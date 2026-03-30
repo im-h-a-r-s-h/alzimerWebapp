@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alzheimer's Disease Detection</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Alzheimer's Disease Detection</h1>
+        <p>This app predicts Alzheimer's Disease using MRI images.</p>
+        <form id="uploadForm" enctype="multipart/form-data">
+            <label for="fileInput">Choose an MRI image:</label>
+            <input type="file" id="fileInput" name="image" accept="image/*" required>
+            <button type="submit">Predict</button>
+        </form>
+        <div id="result"></div>
+        <div id="loading" style="display: none;">Classifying...</div>
+    </div>
+    <script src="js/main.js"></script>
+</body>
+</html>
